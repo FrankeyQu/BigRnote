@@ -1,0 +1,53 @@
+# 环境变量
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# 模型文件
+models/*.pkl
+models/*.joblib
+*.h5
+*.pb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 数据
+*.csv
+*.xlsx
+*.db
+
+# Docker
+.docker/
+
+# 日志
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+tmp/
+temp/
+*.tmp
